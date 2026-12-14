@@ -1,0 +1,7 @@
+streamlit
+requests
+numpy
+PyMuPDF
+ddgs
+faster-whisper
+pyttsx3
